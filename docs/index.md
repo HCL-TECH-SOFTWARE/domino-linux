@@ -62,7 +62,7 @@ Please note, only distributions declared as "Certified" are tested by HCL.
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
-      <td style="background:#9EFF9E;text-align:center;" >Yes</td>
+      <td style="background:#C0C0C0;text-align:center;" >Unknown</td>
     </tr>
     <tr>
       <td><a href="linux/astralinux">Astra Linux</a></td>
@@ -96,8 +96,8 @@ Please note, only distributions declared as "Certified" are tested by HCL.
       <td><a href="linux/oracle">Oracle Linux</a></td>
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
-      <td style="background:#9EFF9E;text-align:center;" >Yes</td>
-      <td style="background:#9EFF9E;text-align:center;" >Yes</td>
+      <td style="background:#C0C0C0;text-align:center;" >Unknown</td>
+      <td style="background:#C0C0C0;text-align:center;" >Unknown</td>
     </tr>
     <tr>
       <td><a href="linux/rockylinux">Rocky Linux</a></td>
@@ -117,8 +117,8 @@ Please note, only distributions declared as "Certified" are tested by HCL.
       <td><a href="linux/photon">VMware Photon OS 5.0</a></td>
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
       <td style="background:#9EFF9E;text-align:center;" >Yes</td>
-      <td style="background:#9EFF9E;text-align:center;" >Yes</td>
-      <td style="background:#9EFF9E;text-align:center;" >Yes</td>
+      <td style="background:#C0C0C0;text-align:center;" >Unknown</td>
+      <td style="background:#C0C0C0;text-align:center;" >Unknown</td>
     </tr>
   </tbody>
 </table>

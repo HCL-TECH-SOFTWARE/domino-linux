@@ -28,7 +28,7 @@ This linux distribution is a fork of Fedora which is a rolling release. Compatib
 | --- | --- |
 | Certified by HCL | No |
 | License         | Free Open Source, MIT |
-| Package Manager | yum |
+| Package Manager | tdnf |
 | Filesystem      |    |
 | Support         |   |
 | Read more       | [Github: Azure Linux](https://github.com/microsoft/AzureLinux) |
